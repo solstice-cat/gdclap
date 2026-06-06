@@ -18,10 +18,12 @@
 3. Открой Geometry Dash и хлопай!
 
 ### Вариант 2: Запуск из исходников (требуется Python 3.7+)
-```bash
+bash
 git clone https://github.com/solstice-cat/gdclap.git
 cd gdclaps
 pip install -r requirements.txt
 python gdclap.py
 
 ВНИМАНИЕ!virustotal жалуется на файл но это все из за прослушки микро(я так думаю) потому что без микро он не будет работать 
+## Связь
+Telegram: @solstice_cat
